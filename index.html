@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Buddy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- BOOTSTRAP -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- PREMIUM FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm">
+<div class="container">
+<a class="navbar-brand fw-bold text-primary">🤖 AI Buddy</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="container text-center mt-5 hero">
+<h1 class="display-4 fw-bold text-primary fade-up">Future of Learning with AI</h1>
+<p class="lead text-muted fade-up delay">Smart tools for modern students</p>
+
+<img src="https://images.unsplash.com/photo-1677442136019-21780ecad995"
+class="img-fluid mt-4 rounded shadow">
+
+<button class="btn btn-primary btn-lg mt-4 fade-up delay2" onclick="openPopup()">Get Started</button>
+</section>
+
+<hr class="my-5">
+
+<!-- FEATURES -->
+<section class="container">
+<div class="row g-4 text-center">
+
+<div class="col-md-4">
+<div class="card feature-card shadow-sm">
+<img src="https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b" class="card-img-top">
+<div class="card-body">
+<h5>🧠 Smart Planner</h5>
+<p>Create AI study schedules instantly</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card feature-card shadow-sm">
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" class="card-img-top">
+<div class="card-body">
+<h5>📚 AI Notes</h5>
+<p>Summarize topics in seconds</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card feature-card shadow-sm">
+<img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" class="card-img-top">
+<div class="card-body">
+<h5>⚡ Instant Help</h5>
+<p>24/7 AI learning assistant</p>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<hr class="my-5">
+
+<!-- VIDEO SECTION -->
+<section class="container text-center">
+<h2 class="text-primary mb-3">See AI in Action</h2>
+
+<div class="ratio ratio-16x9 shadow rounded">
+<iframe src="https://www.youtube.com/embed/2ePf9rue1Ao" allowfullscreen></iframe>
+</div>
+</section>
+
+<hr class="my-5">
+
+<!-- CTA SECTION -->
+<section class="container text-center p-5 bg-white shadow rounded">
+<h3 class="text-primary">Ready to Learn Smarter?</h3>
+<p class="text-muted">Join AI Buddy and transform your learning journey.</p>
+<button class="btn btn-primary btn-lg" onclick="openPopup()">Join Now</button>
+</section>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+<div class="popup-box text-center">
+<h3 class="text-primary">🤖 AI Activated</h3>
+<p>Welcome to AI Buddy! Future of smart learning 🚀</p>
+<button class="btn btn-primary mt-2" onclick="closePopup()">Close</button>
+</div>
+</div>
+
+<footer class="text-center mt-5 mb-3 text-muted">
+Built by Manikanta • 2026
+</footer>
+
+<script>
+function openPopup(){
+document.getElementById("popup").style.display="flex";
+}
+function closePopup(){
+document.getElementById("popup").style.display="none";
+}
+</script>
+
+</body>
+</html>
